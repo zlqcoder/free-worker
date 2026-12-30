@@ -1,0 +1,6 @@
+router/state*.tmp
+router/state.json
+.env*
+.DS_Store
+node_modules/
+*.zip

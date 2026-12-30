@@ -1,0 +1,56 @@
+{
+  "defaultTimeoutSec": 90,
+  "rateLimitCooldownMin": 15,
+  "transientCooldownMin": 3,
+  "routes": [
+    {
+      "id": "opencode-ds-v4.1-flash",
+      "tool": "opencode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "family": "deepseek-v4-flash",
+      "enabled": true
+    },
+    {
+      "id": "codebuddy-ds-v4.1-flash",
+      "tool": "codebuddy",
+      "model": "deepseek-v4.1-flash",
+      "family": "deepseek-v4-flash",
+      "enabled": false
+    },
+    {
+      "id": "amd-ds-v4.1-flash",
+      "tool": "opencode",
+      "model": "amd/DeepSeek-V4.1-Flash",
+      "family": "deepseek-v4-flash",
+      "enabled": false
+    },
+    {
+      "id": "amd-glm-5.3-flash",
+      "tool": "opencode",
+      "model": "amd/GLM-5.3-Flash",
+      "family": "backup",
+      "enabled": false
+    },
+    {
+      "id": "opencode-mimo-free",
+      "tool": "opencode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "family": "backup",
+      "enabled": true
+    },
+    {
+      "id": "codebuddy-hy4.1-flash",
+      "tool": "codebuddy",
+      "model": "hy4.1-flash",
+      "family": "backup",
+      "enabled": false
+    },
+    {
+      "id": "codebuddy-glm-5.3-flash",
+      "tool": "codebuddy",
+      "model": "glm-5.3-flash",
+      "family": "backup",
+      "enabled": false
+    }
+  ]
+}
